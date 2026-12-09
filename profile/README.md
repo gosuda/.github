@@ -168,6 +168,12 @@ The index below covers active public repositories. For everything else, see the 
 
 ---
 
+## Contributor profiles
+
+- [Minseok Song (`metaphoric-dev`)](https://github.com/gosuda/.github/blob/main/profiles/metaphoric-dev/README.md): Systems engineering, compilers, coding agents, and low-latency infrastructure. [Contribution evidence](https://github.com/gosuda/.github/blob/main/profiles/metaphoric-dev/EVIDENCE.md).
+
+---
+
 ## Administrators
 
 Our admins help keep the community welcoming, organized, and running smoothly.  
