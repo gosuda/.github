@@ -1,10 +1,11 @@
-# Minseok Song
+# metaphoric-dev
 
 **Systems engineer | AI agents, compilers, and low-latency infrastructure**
 
 I build and maintain developer tools, language implementations, and infrastructure where correctness, performance, and clear design matter. My work spans Rust, Go, TypeScript, and Python.
 
 - **GitHub:** [@metaphoric-dev](https://github.com/metaphoric-dev)
+- **X:** [@metaphoric_dev](https://x.com/metaphoric_dev)
 - **Earlier GitHub identity:** [@metaphorics](https://github.com/metaphorics)
 - **Community:** [GoSuda](https://github.com/gosuda)
 
